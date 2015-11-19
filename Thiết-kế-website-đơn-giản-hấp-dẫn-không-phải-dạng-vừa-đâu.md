@@ -6,7 +6,7 @@ Nguyên tắc tạo ra một website hay rất đơn giản. Nói chung, nếu m
 Sau khi đã xác định được mục đích sử dụng của web site, hãy áp dụng những bí quyết cơ bản sau để tạo ra một web site dễ sử dụng.
 Đơn giản trong thiết kế
 Đây là nguyên tắc quan trọng nhất khi thiết kế web site. Người thiết kế phải đầu tư công sức để suy nghĩ và lên kế hoạch nếu muốn làm cho web site trở nên dễ hiểu với người sử dụng. 
->> [http://onme.vn/thiet-ke-website-nha-hang-tk264.html](http://onme.vn/thiet-ke-website-du-lich-c3.html)
+>> [thiết kế website du lịch](http://onme.vn/thiet-ke-website-du-lich-c3.html)
 Nếu người sử dụng gặp khó khăn trong việc đăng nhập và sử dụng web site, họ sẽ không đủ kiên nhẫn để theo dõi nội dung của nó. Trường hợp tương tự cũng sẽ xảy ra nếu việc liên hệ và đặt hàng không thuận lợi. Một mục điều tra nho nhỏ về những điều mà khách viếng thăm mong muốn mỗi khi click vào web site sẽ đem lại sự hài lòng cho họ.
 Tạo các đường link rõ ràng
 Một nhân tố góp phần quan trọng trong việc khiến web site dễ sử dụng là tạo được những đường link rõ ràng. Nếu bạn dùng tranh ảnh hay những biểu tượng trong đường link thì phải nhớ đưa ra những tiêu đề giải thích bằng chữ. Điều này nghe có vẻ nhàm chán nhưng sự thật là người sử dụng trang web của bạn không bao giờ muốn lãng phí thời gian cố gắng ngồi đoán xem mình sẽ ghé thăm nơi nào tiếp theo.
