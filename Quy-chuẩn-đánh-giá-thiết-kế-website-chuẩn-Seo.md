@@ -19,6 +19,7 @@ Khi xảy ra lỗi ở đây nghĩa là url của bạn thường không đẹp 
 Đây là một file giúp hiện lên sơ đồ quản lí website của bạn
 Bạn cũng có thể tạo file này rất đơn giản chỉ cần vào
 xml-sitemaps. com nhập địa chỉ website của bạn ,hệ thống sẽ tự động tạo cho bạn 1 sitemap ưng ý. >> [thiết kế website nhà hàng](http://onme.vn/thiet-ke-website-nha-hang-tk264.html)
+
 6.Thẻ title
 Thẻ Title: Phải chứa từ khóa , một trang web tốt phải cho bạn tự động thay đổi thẻ này theo ý muốn để có thể thay đổi từ khóa muốn SEO. Mỗi trang trong website của bạn phải có thẻ title khác nhau.
 7. Thẻ Meta description
