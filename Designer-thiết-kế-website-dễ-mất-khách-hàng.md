@@ -1,0 +1,9 @@
+Designer thiết kế website dễ mất khách hàng
+
+Có một sự thật hiển nhiên xuất hiện từ thời “kinh doanh đồ đá” khi cho rằng: “when you assume, you make an ass of you and me.” tạm dịch là “ Nếu bạn “cứ tưởng”, bạn sẽ không chỉ khiến bạn mà tất cả trở thành lũ ngu ngốc.” Cách diễn đạt này tỏ ra cực kỳ thích hợp với những người làm trong giới sáng tạo, đặc biệt là các designer đôi khi có những thừa nhận sai lầm trong mối quan hệ với khách hàng.
+>> [thiết kế website khách sạn](http://onme.vn/thiet-ke-website-khach-san-tk269.html)
+Khi chúng ta “cứ tưởng”, thường là do chúng ta đang sợ. Nhắc tới chuyện quan hệ khách hàng, bạn cứ nghĩ sẽ dễ hơn nhiều nếu ta cứ chấp nhận làm theo ý mình “tưởng” thay vì hỏi ý kiến khách hàng, mà quên mất rằng: tất cả những mối quan hệ này chính là sự giao tiếp.
+>> [thiết kế website nhà hàng](http://onme.vn/thiet-ke-website-nha-hang-tk264.html)
+Các designer thường tự làm theo ý mình hơn là trao đổi ý kiến với người khác, bởi họ cảm thấy không thoải mái khi biến mình thành kẻ phiền toái vì liên tục đặt ra quá nhiều câu hỏi.Thậm chí có những người lại tránh đặt câu hỏi vì nghĩ làm vậy chẳng khác gì cho khách hàng biết mình thật thiếu kinh nghiệm. Tuy nhiên, hỏi những câu hỏi đúng thực ra lại khiến bạn trở thành người cặn kẽ về chi tiết, tò mò và hiểu biết hơn.
+>> [thiết kế website du lịch](http://onme.vn/thiet-ke-website-du-lich-c3.html)
+Những nhà sáng tạo thành công nhất thường tránh không muốn để mình đi lạc hướng và thông thường được giải quyết bằng lối diễn đạt chân thành và thẳng thắn với khách hàng. Mặt khác, nếu bạn cứ lầm tưởng như thế sẽ làm cho nhiều thông tin đi sai lệch và có thể sẽ “sụp hố” hàng loạt vấn đề sâu xa hơn là bạn nghĩ. Sau khi làm việc với hàng trăm người đứng đầu các doanh nghiệp sáng tạo, tôi đã chứng kiến rất nhiều những lầm tưởng chết người giống nhau được lặp đi lặp lại này, gây ra tình cảnh oái oăm “tự hại mình lại còn hại người”.
