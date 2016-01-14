@@ -1,0 +1,10 @@
+Marketing trực tuyến thiết kế website như thế nào
+
+Sự phát triển của Internet đã làm thay đổi thói quen của người tiêu dùng. Song song với các phương tiện truyền thông truyền thống như TV, radio, báo & tạp chí, thư từ…, các doanh nghiệp ngày nay đã nhanh chóng ứng dụng hình thức Marketing online ( Marketing trực tuyến) vào việc giới thiệu sản phẩm, xúc tiến bán hàng và PR công ty. 
+>> [thiết kế website khách sạn](http://onme.vn/thiet-ke-website-khach-san-tk269.html)
+Marketing online ( marketing trực tuyến ) hiện có những hình thức tiêu biểu sau: Tối ưu trang web trên công cụ tìm kiếm (Search Engine Optimization – SEO), Marketing thông qua công cụ tìm kiếm (Search Engine Marketing – SEM), Marketing qua E-mail (E-mail Marketing) và Marketing mạng cộng đồng (Viral Marketing), Quảng cáo hiển thị như web banner/pop-ups hay quảng cáo đa phương tiện (rich media) hay quảng cáo tương tác (interactive advertising) như in-text/in-game, Quảng cáo qua Web 2.0 như blog hay các diễn đàn.
+>> [thiết kế website du lịch](http://onme.vn/thiet-ke-website-du-lich-c3.html)
+Hiện nay tại Việt Nam, 82% số người sử dụng Internet khi truy cập Internet sẽ bắt đầu với việc tìm kiếm thông tin trên các công cụ tìm kiếm như (Google, Yahoo! Search…); vì vậy các kênh công cụ tìm kiếm đã và đang là những kênh hiệu quả để tiếp cận khách hàng mục tiêu.
+>> [thiết kế website nhà hàng](http://onme.vn/thiet-ke-website-nha-hang-tk264.html)
+SEO – Search Engine Optimization (Tối Ưu Trang Web Trên Công Cụ Tìm Kiếm) là kỹ thuật cải tiến hệ thống thiết kế của trang web công ty để phù hợp nhất với những tiêu chí kỹ thuật do các công cụ tìm kiếm đề ra (tiêu đề trang, thẻ meta, sơ đồ trang web …).
+Kỹ thuật này sẽ giúp nâng cao thứ hạng của trang web công ty trên trang kết quả tìm kiếm. Và nếu thực hiện tốt kỹ thuật này, khi người tiêu dùng tìm thông tin bằng các từ khóa có liên quan đến sản phẩm, dịch vụ hoặc thương hiệu công ty, thông tin của công ty bạn sẽ xuất hiện ngay trang đầu tiên hay có thể ngay vị trí thứ nhất. 
